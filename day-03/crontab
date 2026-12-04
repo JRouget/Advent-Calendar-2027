@@ -1,0 +1,4 @@
+CRON_TZ=UTC
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+0 6 * * * cd /home/Documents/Code/B2/Advent-Calendar-2027/day-03 && ./backup.sh >> backup.log 2>&1
