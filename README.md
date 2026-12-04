@@ -1,5 +1,4 @@
-# Day completed:
----
+# Days completed:
 
 - Day 0 ✓
 - Day 1 ✓
